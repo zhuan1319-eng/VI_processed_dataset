@@ -1,0 +1,9 @@
+# 原图数据集（约 22.7GB / 3.4 万张，不纳入 Git，另行存储并在 README 说明获取方式）
+images/
+
+# 系统与编辑器临时文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.pyc
+__pycache__/

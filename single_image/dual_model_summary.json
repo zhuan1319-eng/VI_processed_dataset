@@ -1,0 +1,202 @@
+{
+  "manifest_sha256": "937577ab5af53c988517ac14c239ab304333c4f8bf69b1fd32c5eb819b365752",
+  "input_records": 11447,
+  "image_status": {
+    "ok": 11447
+  },
+  "dual_success": 11447,
+  "dual_incomplete": 0,
+  "failed_model_rows": 0,
+  "failure_reasons": {},
+  "v2_success": 11447,
+  "percept_success": 11447,
+  "v2_top1_9": {
+    "amusement": 1514,
+    "anger": 24,
+    "awe": 100,
+    "contentment": 474,
+    "disgust": 256,
+    "excitement": 113,
+    "fear": 243,
+    "sadness": 86,
+    "neutral": 8637
+  },
+  "percept_top1_8": {
+    "amusement": 3281,
+    "anger": 358,
+    "awe": 334,
+    "contentment": 5801,
+    "disgust": 139,
+    "excitement": 649,
+    "fear": 565,
+    "sadness": 320
+  },
+  "forced_8_agreement": {
+    "numerator": 6001,
+    "denominator": 11447,
+    "rate": 0.5242421595177775
+  },
+  "natural_non_neutral_agreement": {
+    "numerator": 1834,
+    "denominator": 2810,
+    "rate": 0.6526690391459075
+  },
+  "forced_matches_among_v2_neutral_dual": 4167,
+  "v2_neutral": {
+    "numerator": 8637,
+    "denominator": 11447,
+    "rate": 0.7545208351533153
+  },
+  "v2_neutral_old_y": {
+    "2": 6544,
+    "0": 1655,
+    "1": 438
+  },
+  "v2_neutral_percept": {
+    "amusement": 2094,
+    "anger": 322,
+    "awe": 243,
+    "contentment": 4884,
+    "disgust": 36,
+    "excitement": 419,
+    "fear": 394,
+    "sadness": 245
+  },
+  "v2_neutral_percept_unavailable": 0,
+  "valence_opposite": {
+    "numerator": 322,
+    "denominator": 2810,
+    "rate": 0.11459074733096085
+  },
+  "old_y_mapping": {
+    "2": "positive",
+    "0": "negative",
+    "1": "neutral"
+  },
+  "v2_old_valence_agreement": {
+    "numerator": 2347,
+    "denominator": 11447,
+    "rate": 0.20503188608369005
+  },
+  "percept_old_valence_agreement": {
+    "numerator": 8243,
+    "denominator": 11447,
+    "rate": 0.720101336594741
+  },
+  "margin_quantiles": {
+    "emotionclip_v2_9_margin": {
+      "0": 0.0,
+      "0.1": 0.7804422900080681,
+      "0.25": 0.9928408315172419,
+      "0.5": 0.9999940018410598,
+      "0.75": 0.9999999996282831,
+      "0.9": 0.9999999999998107,
+      "1": 1.0
+    },
+    "perceptclip_8_margin": {
+      "0": 0.0,
+      "0.1": 0.08617242574691773,
+      "0.25": 0.23091797530651093,
+      "0.5": 0.4914250671863556,
+      "0.75": 0.75875055603683,
+      "0.9": 0.9124525718390941,
+      "1": 0.9995827557868324
+    }
+  },
+  "low_margin_quantile": 0.1,
+  "low_margin_thresholds": {
+    "emotionclip_v2_9_margin": 0.7804422900080681,
+    "perceptclip_8_margin": 0.08617242574691773
+  },
+  "review_risk_counts": {
+    "P1_non_neutral_disagreement": 976,
+    "P1_v2_neutral": 8637,
+    "P1_valence_opposite": 322,
+    "P2_low_margin": 2177,
+    "P2_old_vote_conflict": 9668,
+    "P2_old_vote_weak": 6076,
+    "quality_issue": 586
+  },
+  "contingency_forced_8": {
+    "amusement": {
+      "amusement": 2732,
+      "anger": 125,
+      "awe": 18,
+      "contentment": 2602,
+      "disgust": 9,
+      "excitement": 380,
+      "fear": 80,
+      "sadness": 40
+    },
+    "anger": {
+      "amusement": 8,
+      "anger": 88,
+      "awe": 1,
+      "contentment": 54,
+      "disgust": 1,
+      "excitement": 10,
+      "fear": 17,
+      "sadness": 6
+    },
+    "awe": {
+      "amusement": 63,
+      "anger": 20,
+      "awe": 236,
+      "contentment": 282,
+      "disgust": 0,
+      "excitement": 6,
+      "fear": 8,
+      "sadness": 6
+    },
+    "contentment": {
+      "amusement": 224,
+      "anger": 40,
+      "awe": 35,
+      "contentment": 2238,
+      "disgust": 7,
+      "excitement": 43,
+      "fear": 63,
+      "sadness": 62
+    },
+    "disgust": {
+      "amusement": 66,
+      "anger": 15,
+      "awe": 13,
+      "contentment": 180,
+      "disgust": 116,
+      "excitement": 4,
+      "fear": 33,
+      "sadness": 8
+    },
+    "excitement": {
+      "amusement": 46,
+      "anger": 10,
+      "awe": 4,
+      "contentment": 100,
+      "disgust": 0,
+      "excitement": 140,
+      "fear": 11,
+      "sadness": 5
+    },
+    "fear": {
+      "amusement": 110,
+      "anger": 31,
+      "awe": 17,
+      "contentment": 97,
+      "disgust": 3,
+      "excitement": 56,
+      "fear": 295,
+      "sadness": 37
+    },
+    "sadness": {
+      "amusement": 32,
+      "anger": 29,
+      "awe": 10,
+      "contentment": 248,
+      "disgust": 3,
+      "excitement": 10,
+      "fear": 58,
+      "sadness": 156
+    }
+  }
+}

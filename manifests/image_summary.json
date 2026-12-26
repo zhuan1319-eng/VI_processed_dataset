@@ -1,0 +1,44 @@
+{
+  "week_1_post_rows": 18670,
+  "posts_with_images": 18670,
+  "posts_without_images": 0,
+  "image_files": 34610,
+  "image_bytes": 23815237620,
+  "largest_image_bytes": 24815091,
+  "excluded_files_by_reason": {
+    "post_absent_from_week_1_csv": 4928,
+    "excluded_duplicate_copy": 2
+  },
+  "destination_name_collisions": 0,
+  "post_counts_below_week_1_raw_audit": 1,
+  "historical_subset_coverage": {
+    "week4_clean": {
+      "rows": 31026,
+      "exact_source_path": 31026,
+      "unique_filename_fallback": 0,
+      "unmatched": 0,
+      "ambiguous_filename_fallback": 0
+    },
+    "week4_majority_vote": {
+      "rows": 34390,
+      "exact_source_path": 34390,
+      "unique_filename_fallback": 0,
+      "unmatched": 0,
+      "ambiguous_filename_fallback": 0
+    },
+    "recent_single_image_11447": {
+      "rows": 11447,
+      "exact_source_path": 11447,
+      "unique_filename_fallback": 0,
+      "unmatched": 0,
+      "ambiguous_filename_fallback": 0
+    },
+    "formal_vi_single_image": {
+      "rows": 11447,
+      "exact_source_path": 11447,
+      "unique_filename_fallback": 0,
+      "unmatched": 0,
+      "ambiguous_filename_fallback": 0
+    }
+  }
+}

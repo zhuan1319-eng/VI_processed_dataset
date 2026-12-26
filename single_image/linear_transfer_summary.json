@@ -1,0 +1,271 @@
+{
+  "input_n": 11447,
+  "linear_status": {
+    "ok": 11447
+  },
+  "manifest_sha256": "937577ab5af53c988517ac14c239ab304333c4f8bf69b1fd32c5eb819b365752",
+  "baseline_csv_sha256": "770be51a810a7ce9bf065ac8f4e2c35eba4fca13c9a0787d81e4f27e0b2df238",
+  "linear_predictions_sha256": "5785ee9a6c85fbe8aaf3343f71600e17bd9bff79fa0dcb03d16246775d0ec967",
+  "provenance": {
+    "target_manifest_sha256": "937577ab5af53c988517ac14c239ab304333c4f8bf69b1fd32c5eb819b365752",
+    "FI_manifest_sha256": "28f84a6af05418cdafa960aaf7bad47bdee3bdf9ea92d04a5f5f41dc768f81f3",
+    "FI_archived_training_code_sha256": "56e3f7f2c4402e29f9296611a7aa44aadd7925dae8ebbe219013006aea5886d4",
+    "FI_current_training_code_sha256": "0055026db6a14944318f6405081d7b468180046882d21e7c61937023580d64ca",
+    "revision": "9c140ef68c40dbcefda6548c1bed301da206c34c",
+    "backbone_sha256": "b3d83b57423a070150ca67c87f7ad2a163b531a890632f4ebe3cf1c12a08ffd9",
+    "head_sha256": "98a8ed0e5cc064d2ddd17da97b9681fe4534239f0c222a0ae4363e339ea06fcf",
+    "historical_adapter_sha256": "721f56f0a1ea343413d75bbf26a82eeed47f1ba6baf038d980de0e6be67266d1",
+    "transfer_script_sha256": "e684ccb55b0b4cccef8776ce5999d9204c44eb0b2c4ee778314e94976b06bfea",
+    "torch": "2.6.0+cu124",
+    "batch_size": 32,
+    "labels": [
+      "amusement",
+      "anger",
+      "awe",
+      "contentment",
+      "disgust",
+      "excitement",
+      "fear",
+      "sadness"
+    ]
+  },
+  "smoke": {
+    "FI_test_export_matching": 2680,
+    "FI_test_export_n": 2680,
+    "FI_fresh_image_top1_matching": 32,
+    "FI_fresh_image_n": 32,
+    "FI_feature_cosine_min": 1.0,
+    "FI_feature_absdiff_max": 0.0,
+    "target_smoke_passed": 32
+  },
+  "historical_FI_test": {
+    "n": 2680,
+    "accuracy": 0.732089552238806,
+    "macro_f1": 0.6920883082727041,
+    "macro_recall": 0.6869874085421634,
+    "C": 1.0
+  },
+  "distributions": {
+    "v2_natural9": {
+      "amusement": 1514,
+      "anger": 24,
+      "awe": 100,
+      "contentment": 474,
+      "disgust": 256,
+      "excitement": 113,
+      "fear": 243,
+      "sadness": 86,
+      "neutral": 8637
+    },
+    "v2_forced8": {
+      "amusement": 5986,
+      "anger": 185,
+      "awe": 621,
+      "contentment": 2712,
+      "disgust": 435,
+      "excitement": 316,
+      "fear": 646,
+      "sadness": 546
+    },
+    "perceptclip": {
+      "amusement": 3281,
+      "anger": 358,
+      "awe": 334,
+      "contentment": 5801,
+      "disgust": 139,
+      "excitement": 649,
+      "fear": 565,
+      "sadness": 320
+    },
+    "linear8": {
+      "amusement": 46,
+      "anger": 336,
+      "awe": 1029,
+      "contentment": 3582,
+      "disgust": 428,
+      "excitement": 2724,
+      "fear": 77,
+      "sadness": 3225
+    }
+  },
+  "agreement": {
+    "all": {
+      "linear_vs_v2_forced8": {
+        "numerator": 2882,
+        "denominator": 11447,
+        "rate": 0.2517690224512973,
+        "kappa": 0.16548267501348934,
+        "opposite_valence": 3082
+      },
+      "linear_vs_perceptclip": {
+        "numerator": 3647,
+        "denominator": 11447,
+        "rate": 0.31859875950030575,
+        "kappa": 0.163488554759165,
+        "opposite_valence": 3444
+      },
+      "v2_forced8_vs_perceptclip": {
+        "numerator": 6001,
+        "denominator": 11447,
+        "rate": 0.5242421595177775,
+        "kappa": 0.34088923907806734,
+        "opposite_valence": 1402
+      }
+    },
+    "v2_neutral": {
+      "linear_vs_v2_forced8": {
+        "numerator": 1932,
+        "denominator": 8637,
+        "rate": 0.22368878082667593,
+        "kappa": 0.12491508654542487,
+        "opposite_valence": 2810
+      },
+      "linear_vs_perceptclip": {
+        "numerator": 2616,
+        "denominator": 8637,
+        "rate": 0.3028829454671761,
+        "kappa": 0.12392937644668614,
+        "opposite_valence": 3050
+      },
+      "v2_forced8_vs_perceptclip": {
+        "numerator": 4167,
+        "denominator": 8637,
+        "rate": 0.48245918721778397,
+        "kappa": 0.28187770370815546,
+        "opposite_valence": 1080
+      }
+    },
+    "v2_non_neutral": {
+      "linear_vs_v2_forced8": {
+        "numerator": 950,
+        "denominator": 2810,
+        "rate": 0.33807829181494664,
+        "kappa": 0.2728133827047402,
+        "opposite_valence": 272
+      },
+      "linear_vs_perceptclip": {
+        "numerator": 1031,
+        "denominator": 2810,
+        "rate": 0.36690391459074734,
+        "kappa": 0.26068609473323195,
+        "opposite_valence": 394
+      },
+      "v2_forced8_vs_perceptclip": {
+        "numerator": 1834,
+        "denominator": 2810,
+        "rate": 0.6526690391459075,
+        "kappa": 0.5062008473534115,
+        "opposite_valence": 322
+      }
+    },
+    "no_exact_fi_overlap": {
+      "linear_vs_v2_forced8": {
+        "numerator": 2882,
+        "denominator": 11447,
+        "rate": 0.2517690224512973,
+        "kappa": 0.16548267501348934,
+        "opposite_valence": 3082
+      },
+      "linear_vs_perceptclip": {
+        "numerator": 3647,
+        "denominator": 11447,
+        "rate": 0.31859875950030575,
+        "kappa": 0.163488554759165,
+        "opposite_valence": 3444
+      },
+      "v2_forced8_vs_perceptclip": {
+        "numerator": 6001,
+        "denominator": 11447,
+        "rate": 0.5242421595177775,
+        "kappa": 0.34088923907806734,
+        "opposite_valence": 1402
+      }
+    }
+  },
+  "paired_percept_agreement": {
+    "all": {
+      "all_three_agree": 1966,
+      "new_only": 1681,
+      "original_only": 4035,
+      "neither": 3765
+    },
+    "v2_neutral": {
+      "all_three_agree": 1292,
+      "new_only": 1324,
+      "original_only": 2875,
+      "neither": 3146
+    },
+    "v2_non_neutral": {
+      "all_three_agree": 674,
+      "new_only": 357,
+      "original_only": 1160,
+      "neither": 619
+    },
+    "no_exact_fi_overlap": {
+      "all_three_agree": 1966,
+      "new_only": 1681,
+      "original_only": 4035,
+      "neither": 3765
+    }
+  },
+  "v2_neutral_reassignment": {
+    "v2_forced8": {
+      "amusement": 4472,
+      "anger": 161,
+      "awe": 521,
+      "contentment": 2238,
+      "disgust": 179,
+      "excitement": 203,
+      "fear": 403,
+      "sadness": 460
+    },
+    "perceptclip": {
+      "amusement": 2094,
+      "anger": 322,
+      "awe": 243,
+      "contentment": 4884,
+      "disgust": 36,
+      "excitement": 419,
+      "fear": 394,
+      "sadness": 245
+    },
+    "linear8": {
+      "amusement": 2,
+      "anger": 289,
+      "awe": 829,
+      "contentment": 2769,
+      "disgust": 135,
+      "excitement": 1592,
+      "fear": 23,
+      "sadness": 2998
+    }
+  },
+  "FI_exact_byte_hash_overlap": {
+    "train": 0,
+    "val": 0,
+    "test": 0,
+    "excluded": 0
+  },
+  "historical_weak_label_agreement": {
+    "v2_natural9": {
+      "numerator": 2347,
+      "denominator": 11447,
+      "rate": 0.20503188608369005
+    },
+    "v2_forced8": {
+      "numerator": 8103,
+      "denominator": 11447,
+      "rate": 0.7078710579191054
+    },
+    "perceptclip": {
+      "numerator": 8243,
+      "denominator": 11447,
+      "rate": 0.720101336594741
+    },
+    "linear8": {
+      "numerator": 6626,
+      "denominator": 11447,
+      "rate": 0.5788416178911505
+    }
+  }
+}
